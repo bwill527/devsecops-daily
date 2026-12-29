@@ -86,6 +86,19 @@ python -m pytest -v
 bandit app.py rotation.py progress.py
 python -m pip_audit
 ```
+## Application Screenshots
+
+### Interactive Study Window
+![Study Window](screenshots/study-window.png)
+
+### Application Settings
+![Settings](screenshots/study-window1.png)
+
+### Study Progress Dashboard
+![Study Progress](screenshots/study-progress.png)
+
+### Automated DevSecOps CI Pipeline
+![CI Pipeline](screenshots/ci-pipeline.png)
 
 ## Career Development
 
