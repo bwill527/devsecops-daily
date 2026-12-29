@@ -1,0 +1,93 @@
+[
+  {
+    "title": "OWASP Top 10 (2025)",
+    "color": "#FBBF24",
+    "content": [
+      "A01 - Broken Access Control",
+      "A02 - Security Misconfiguration",
+      "A03 - Software Supply Chain Failures",
+      "A04 - Cryptographic Failures",
+      "A05 - Injection",
+      "A06 - Insecure Design",
+      "A07 - Authentication Failures",
+      "A08 - Software or Data Integrity Failures",
+      "A09 - Security Logging and Alerting Failures",
+      "A10 - Mishandling of Exceptional Conditions"
+    ]
+  },
+  {
+    "title": "Understanding Vulnerabilities",
+    "color": "#60A5FA",
+    "content": [
+      "A01 - Broken Access Control\nUnauthorized access to resources.\nPrevention: RBAC, authorization and least privilege.",
+      "A02 - Security Misconfiguration\nInsecure system settings.\nPrevention: Secure defaults and configuration reviews.",
+      "A03 - Software Supply Chain Failures\nCompromised dependencies or build tools.\nPrevention: Dependency scanning and trusted packages.",
+      "A04 - Cryptographic Failures\nInadequate protection of sensitive data.\nPrevention: Encryption, HTTPS and secure password hashing.",
+      "A05 - Injection\nUntrusted input is interpreted as instructions.\nPrevention: Parameterized queries and output encoding.",
+      "A06 - Insecure Design\nMissing architectural security controls.\nPrevention: Threat modeling and secure design.",
+      "A07 - Authentication Failures\nWeak login or session security.\nPrevention: MFA and secure session management.",
+      "A08 - Software or Data Integrity Failures\nUnverified software or data is trusted.\nPrevention: Digital signatures and integrity checks.",
+      "A09 - Security Logging and Alerting Failures\nSuspicious activity goes undetected.\nPrevention: Logging, monitoring and alerts.",
+      "A10 - Mishandling of Exceptional Conditions\nErrors cause insecure application behavior.\nPrevention: Exception handling and secure failure."
+    ]
+  },
+  {
+    "title": "DevSecOps Tools",
+    "color": "#4ADE80",
+    "content": [
+      "Git - Version control",
+      "GitHub - Code hosting and collaboration",
+      "VS Code - Code development",
+      "Python - Scripting and automation",
+      "Linux/Bash - System administration and scripting",
+      "GitHub Actions - Automated CI/CD pipelines",
+      "Jenkins - CI/CD automation",
+      "Cypress - Web application testing",
+      "Pytest - Python automated testing",
+      "Postman - API testing",
+      "SonarQube - Code quality and security analysis",
+      "Semgrep - Static source code security scanning",
+      "OWASP ZAP - Dynamic application security testing",
+      "Burp Suite - Web application security testing",
+      "Dependabot - Vulnerable dependency detection",
+      "Gitleaks - Exposed credential detection",
+      "Trivy - Container and dependency scanning",
+      "OWASP Threat Dragon - Threat modeling",
+      "Docker - Application containerization",
+      "Kubernetes - Container orchestration",
+      "Terraform - Infrastructure as Code",
+      "AWS/Azure - Cloud infrastructure",
+      "Splunk - Log analysis and security monitoring",
+      "Prometheus - System and application metrics",
+      "Grafana - Monitoring dashboards"
+    ]
+  },
+  {
+    "title": "DevSecOps Lifecycle",
+    "color": "#C084FC",
+    "content": [
+      "1. PLAN\nDefine requirements, risks and security controls.\nTools: Jira, GitHub Projects, OWASP Threat Dragon.",
+      "2. CODE\nDevelop secure code and perform code reviews.\nTools: VS Code, Git, Python, Semgrep, Gitleaks.",
+      "3. BUILD\nCompile, package and scan software dependencies.\nTools: GitHub Actions, Jenkins, Docker, Dependabot.",
+      "4. TEST\nValidate functionality, performance and security.\nTools: Cypress, Pytest, Postman, OWASP ZAP, SonarQube.",
+      "5. RELEASE\nApprove software and verify release integrity.\nTools: GitHub Releases, Trivy, Cosign.",
+      "6. DEPLOY\nDeliver software into secure environments.\nTools: Docker, Kubernetes, Terraform, AWS/Azure.",
+      "7. OPERATE\nMaintain applications and apply security patches.\nTools: Linux, Ansible, Kubernetes.",
+      "8. MONITOR\nTrack performance, security events and vulnerabilities.\nTools: Splunk, Grafana, Prometheus."
+    ]
+  },
+  {
+    "title": "Security Testing Methods",
+    "color": "#FB923C",
+    "content": [
+      "SAST - Static Application Security Testing\nScans source code without running the application.\nTools: Semgrep, SonarQube, CodeQL.\nStage: Code/Build.",
+      "DAST - Dynamic Application Security Testing\nTests a running application from the outside.\nTools: OWASP ZAP, Burp Suite.\nStage: Test.",
+      "SCA - Software Composition Analysis\nDetects vulnerable third-party dependencies.\nTools: Dependabot, Snyk, Trivy.\nStage: Build/Test.",
+      "IAST - Interactive Application Security Testing\nAnalyzes internal application activity during testing.\nTools: Contrast Assess.\nStage: Test.",
+      "RASP - Runtime Application Self-Protection\nMonitors and helps block attacks at runtime. It is protection rather than testing.\nTools: Contrast Protect.\nStage: Operate/Monitor.",
+      "SECRET SCANNING\nDetects exposed passwords, tokens and API keys.\nTools: Gitleaks, GitHub Secret Scanning.\nStage: Code/Build.",
+      "CONTAINER SCANNING\nDetects vulnerabilities in container images.\nTools: Trivy, Grype.\nStage: Build/Deploy.",
+      "IaC SCANNING\nDetects insecure infrastructure configurations.\nTools: Checkov, KICS, Trivy.\nStage: Code/Build/Deploy."
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Sensitive environment files
+.env
+.env.*
+!.env.example
+
+# Build files
+build/
+dist/
+
+# Operating system files
+Thumbs.db
+.DS_Store
